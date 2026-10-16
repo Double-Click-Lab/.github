@@ -55,7 +55,7 @@ MiRobot과 OpenManipulator-X를 활용하여 Pick & Place, End-effector 제어, 
 - GitHub: Double-Click-Lab
 - Instagram: double_click.lab
 - Naver Cafe: Double Click.Lab
-- Homepage: Double Click
+- Homepage: Double Click (https://doubleclick.lab.cbnu.ac.kr/) &nbsp;
 - Email: doubleclicklab@gmail.com
 
 ---
